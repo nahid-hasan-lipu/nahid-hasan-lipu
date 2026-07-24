@@ -1,8 +1,8 @@
 # Nahid Hasan Lipu
 
-Data Analytics postgraduate (Master of Applied Technologies, Unitec Institute of Technology, Auckland) with a Computer Science & Engineering background and two and a half years of hands-on data work inside a live US healthcare EHR system. Open to data analytics roles across any domain — business, financial, or healthcare — in New Zealand.
+Data Analytics graduate (Master of Applied Technologies, Unitec Institute of Technology, Auckland — thesis awarded Grade A) with a Computer Science & Engineering background and two and a half years of hands-on data work inside a live US healthcare EHR system. Open to data analytics roles across any domain — business, financial, or healthcare — in New Zealand.
 
-[LinkedIn](https://www.linkedin.com/in/nahid-hasan-lipu-922447355/)
+[Portfolio](https://nahid-hasan-lipu.github.io/) · [LinkedIn](https://www.linkedin.com/in/nahid-hasan-lipu-922447355/)
 
 ## Featured Projects
 
@@ -10,7 +10,7 @@ Each project below is built end-to-end on real public or official data — clean
 
 ### Master's Thesis
 
-**[Procedural Fairness in HR Machine Learning](https://github.com/nahid-hasan-lipu/procedural-fair-hr-decisions)**
+**[Procedural Fairness in HR Machine Learning](https://github.com/nahid-hasan-lipu/procedural-fair-hr-decisions)** · Awarded Grade A
 A fairness-audit framework for HR ML models — statistical and procedural fairness metrics, bias-mitigation method comparison, tested across 4 real-world datasets.
 
 ### New Zealand Market Analytics
